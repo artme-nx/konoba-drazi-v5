@@ -1,0 +1,76 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-ink-600: #33484F;
+  --primitive-color-ink-700: #223339;
+  --primitive-color-ink-800: #17262C;
+  --primitive-color-ink-900: #0F1D22;
+  --primitive-color-ink-950: #0A1418;
+  --primitive-color-stone-100: #F5EEE1;
+  --primitive-color-stone-200: #EAE0CC;
+  --primitive-color-stone-400: #C9B99C;
+  --primitive-color-stone-600: #93826A;
+  --primitive-color-ember-400: #E8A34F;
+  --primitive-color-ember-500: #D9822B;
+  --primitive-color-ember-600: #B4611A;
+  --primitive-color-ember-800: #5C300D;
+  --primitive-color-cove-300: #7FB4BA;
+  --primitive-color-cove-500: #2E7480;
+  --primitive-color-cove-700: #184049;
+  --primitive-font-display: var(--font-fraunces), 'Fraunces', 'Iowan Old Style', serif;
+  --primitive-font-sans: var(--font-worksans), 'Work Sans', system-ui, sans-serif;
+  --primitive-font-mono: var(--font-mono), 'Space Mono', monospace;
+  --primitive-motion-duration-micro: 180ms;
+  --primitive-motion-duration-base: 420ms;
+  --primitive-motion-duration-reveal: 900ms;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-tide: cubic-bezier(0.45, 0, 0.2, 1);
+  --primitive-tracking-display: -0.01em;
+  --primitive-tracking-label: 0.22em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #0A1418;
+  --foreground: #F5EEE1;
+  --panel: #0F1D22;
+  --panel-foreground: #F5EEE1;
+  --muted: #17262C;
+  --muted-foreground: #C9B99C;
+  --border: #223339;
+  --accent: #D9822B;
+  --accent-foreground: #0A1418;
+  --accent-soft: #5C300D;
+  --cove: #2E7480;
+  --cove-soft: #184049;
+  --cove-bright: #7FB4BA;
+  --rail-bg: #0A1418;
+  --rail-fg: #C9B99C;
+  --rail-fg-active: #E8A34F;
+  --type-display: var(--font-fraunces), 'Fraunces', 'Iowan Old Style', serif;
+  --type-body: var(--font-worksans), 'Work Sans', system-ui, sans-serif;
+  --type-label: var(--font-mono), 'Space Mono', monospace;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-tide: cubic-bezier(0.45, 0, 0.2, 1);
+  --duration-micro: 180ms;
+  --duration-base: 420ms;
+  --duration-reveal: 900ms;
+  --tracking-display: -0.01em;
+  --tracking-label: 0.22em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --rail-width: 4.25rem;
+  --rail-width-mobile: 100%;
+  --panel-image-overlay: linear-gradient(180deg, rgba(10,20,24,0.15) 0%, rgba(10,20,24,0.05) 40%, rgba(10,20,24,0.55) 100%);
+  --panel-image-overlay-strong: linear-gradient(180deg, rgba(10,20,24,0.35) 0%, rgba(10,20,24,0.1) 35%, rgba(10,20,24,0.75) 100%);
+  --button-primary-bg: #D9822B;
+  --button-primary-fg: #0A1418;
+  --button-primary-hover-bg: #E8A34F;
+  --button-ghost-border: #C9B99C;
+  --button-ghost-hover-border: #E8A34F;
+  --kicker-size: 0.7rem;
+}
