@@ -1,0 +1,12 @@
+Konoba Draži — Vodice (v5)
+
+Stranica online (GitHub Pages):
+https://artme-nx.github.io/konoba-drazi-v5/
+
+Repozitorij:
+https://github.com/artme-nx/konoba-drazi-v5
+
+Objavljeno: 2026-07-10
+Deploy: gh-pages branch (statički export iz `npm run build` → out/)
+Arhetip: split-screen / diptych — vertikalna traka za navigaciju + naizmjenične
+sekcije sa "sticky" slikovnom kolonom i samostalno scrollajućim tekstom.
